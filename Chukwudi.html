@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+ <title>Chukwudi Anthony Chukwuma</title>
+
+ <!-- General page styling-->
+
+<style>
+
+
+ 
+h1{
+  text-align:center;  <!-- to Align my text in the middle -->
+}
+  
+body{
+background: #0f0f23;
+color: white;
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+justify-content: center;
+padding: 100px;
+
+}
+
+.wrapper{
+background: purple;
+width:700px;
+height:70px;
+border-radius:20px;
+text-align: center;
+justify-content: center;
+padding: 20px;
+margin-bottom: 50px;
+ <!--I used this to design my page header -->
+}
+
+h2{
+font-size:23px;
+color: white;
+}
+
+h3{
+font-size: 25px;
+color: ash;
+}
+
+.a{
+width: 150px;
+height: 45px;
+border: none;
+outline: none;
+border-radius: 40px;
+background: purple ;
+text-align: center;
+color: white;
+font-size: 15px;
+<!--I used this to style my button -->
+}
+
+ section {
+background-color: rgba(255,255,255, 0.05);
+backdrop-filter: blur(10px);
+padding: 40px 60px;
+border-radius: 20px;
+box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+margin-bottom: 50px;
+}
+
+</style>
+
+
+</head>
+<body>
+
+<div class="wrapper" id="wrapper" >
+
+<h1><b>WELCOME TO MY INS205 WEB PAGE</b></h1>
+</div>
+
+
+ <!-- Section Describing Myself -->
+<section>
+
+
+<div>
+<h1> Personal Profile </h1></div>
+
+<div> 
+
+<p><h2><strong>Full Name:</strong> Chukwudi Anthony Chukwuma</p>
+
+        <p><strong>Department:</strong> Computer Science</p>
+
+        <p><strong>Matric Number:</strong> UJ/2024/NS/0816</p>
+
+        <p><strong>Level:</strong> 200 Level </h2></p>
+</div>
+
+<div>
+
+<p><h3>
+I am a computer science student at the University of Jos. I am passionate about technology, programming and solving real world problems. I enjoy learning new skills and continuously improving my knowledge in web development, programming and computer systems. 
+I am passionate about creating simple, functional and user friendly solutions. In addition to academic studies I enjoy learning new technologies, video editing and also playing video games.
+My goal is to become a skilled software developer who uses technology to solve real-world problems and make a positive impact in the society. I believe that hard work, continuous learning, and determination are essential for achieving success in the feild of technology.</h3></p>
+</div>
+
+</section>
+
+
+ <!-- Section Describing This web page -->
+<section>
+
+<div>
+<h1>About This Web Page</h1>
+</div>
+
+<div>
+<p><h3>This web page is a personal portfolio created as part of my INS205 assignment. It introduces me and provide information about my academic backgrounds, skills, interests and career goals. It also demonstrate my understanding of the fundamental concept of web development, including the use HTML5 elements to structure content and css to style and enhance the appaerance of a webpage. This web page includes a contact section with a working email button, making it easy for visitors to get in touch with me. The page is organized with clear sections and styled to be simple, attractive and easy to navigate.
+The project applies important concepts taught in this course.
+completing this has helped me improve my understanding of the fundamentals of web development and prepare me for creating more advanced websites in the future.</h3></p>
+</div>
+</section>
+
+
+ <!-- Contact Section -->
+<section>
+<div class="b">
+<h1>Contact Me</h1>
+</div>
+
+<p><h3> Click the button below to contact me</h3></p>
+
+ <!-- Contact and Mailto section -->
+
+<div>
+<a
+href="mailto:2024NS0816@unijos.edu.ng">
+<button class="a"  id="button">SEND EMAIL</button>
+</a>
+</section>
+
+</div>
+
+<script>
+        /* -------------------------------------------------------
+           Matric-number → button colour
+           Replace the matric value below with your own number.
+           ------------------------------------------------------- */
+        const matric = "UJ/2024/NS/0816"; // <-- CHANGE THIS TO YOUR MAT. NO.
+
+	/* CHANGE NOTHING BEYOND THIS POINT - CHANGE NOTHING BEYOND THIS POINT */ 
+
+        function hashString(str) {
+            let hash = 0;
+            for (let i = 0; i < str.length; i++) {
+                hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+            }
+            return hash;
+        }
+
+        // Normalise input
+        const normalised = matric.trim().toUpperCase();
+
+        // Map the hash to a hue value between 0 and 359 degrees
+        const hue = hashString(normalised) % 360;
+
+        // Build an HSL colour: fixed saturation & lightness, varying hue
+        const buttonColour = `hsl(${hue}, 65%, 45%)`;
+
+        // Apply the colour to the Send Email button
+        document.getElementById("send-btn").style.background = buttonColour;
+    </script>
+
+
+</body>
+
+</htm>
